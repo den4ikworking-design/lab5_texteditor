@@ -1,11 +1,13 @@
-"""Работа с файлами. (Задача Кондратьева С.)"""
+"""Работа с файлами."""
 
 
 def open_file(path):
     """Прочитать файл в кодировке UTF-8 и вернуть текст."""
-    raise NotImplementedError  # TODO: Кондратьев С.
+    with open(path, "r", encoding="utf-8") as f:
+        return f.read()
 
 
 def save_file(path, text):
     """Записать текст в файл в кодировке UTF-8."""
-    raise NotImplementedError  # TODO: Кондратьев С.
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(text)
