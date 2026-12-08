@@ -1,4 +1,4 @@
-"""Ядро редактора: хранение и правка текста."""
+"""Ядро редактора: хранение и правка текста. (Задача Манова Т.)"""
 
 
 class Document:
@@ -8,25 +8,15 @@ class Document:
         self.text = text
         self.path = None
         self.modified = False
-        self._history = []
 
     def insert(self, pos, s):
         """Вставить строку s в позицию pos."""
-        self._history.append(self.text)
-        self.text = self.text[:pos] + s + self.text[pos:]
-        self.modified = True
+        raise NotImplementedError  # TODO: Манов Т.
 
     def delete(self, start, end):
         """Удалить символы с позиции start до end."""
-        self._history.append(self.text)
-        self.text = self.text[:start] + self.text[end:]
-        self.modified = True
-
-    def __len__(self):
-        return len(self.text)
+        raise NotImplementedError  # TODO: Манов Т.
 
     def undo(self):
         """Отменить последнее изменение."""
-        if self._history:
-            self.text = self._history.pop()
-            self.modified = True
+        raise NotImplementedError  # TODO: Манов Т.
