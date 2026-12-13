@@ -12,4 +12,10 @@
 
 ## Запуск
 
-Пока не реализовано.
+Требуется Python 3.8+ с установленным Tkinter.
+
+    python main.py
+
+## Тесты
+
+    python -m unittest discover -s tests -t . 
